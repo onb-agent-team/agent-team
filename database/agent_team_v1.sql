@@ -33,5 +33,5 @@ VALUES (
     'TENANT_HUB_TPO',
     'TenantHub TPO Agent',
     'Task & Project Orchestrator - Receives feature requests, normalizes and decomposes them into Jira tasks',
-    'http://claude-bot-api.onbtech.com'
+    'http://tenant-hub-tpo.onbtech.com'
 );
