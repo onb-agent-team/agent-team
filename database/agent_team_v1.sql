@@ -4,7 +4,7 @@
 CREATE SCHEMA IF NOT EXISTS agent_team;
 
 -- User oluştur
-CREATE USER n8n_app WITH PASSWORD 'SIFRE_DEGISTIR';
+CREATE USER n8n_app WITH PASSWORD '123456789';
 
 -- Şema üzerinde kullanım izni
 GRANT USAGE ON SCHEMA agent_team TO n8n_app;
